@@ -69,7 +69,7 @@ footer a{color:var(--muted)}
 
   <article>
     <h1>Privacy policy</h1>
-    <p class="date">Last updated: November 21, 2026</p>
+    <p class="date">Last updated: December 29, 2026</p>
 
     <div class="summary"><p>Wortfreund has no accounts, no ads, no analytics and no tracking. Your words, pictures and progress stay on your phone. A few features use online services, and this page lists each one, what it receives and when.</p></div>
 
@@ -98,7 +98,7 @@ footer a{color:var(--muted)}
       </section>
       <section class="svc">
         <h3>Picture search · BrewedLabs relay → Pixabay, Pexels</h3>
-        <dl><dt>Receives</dt><dd>The search term, usually the word's English meaning, plus the picture type and safe search. The request goes through a small BrewedLabs relay on Cloudflare, so Pixabay and Pexels see Cloudflare's address, not yours. The relay stores no logs. It holds your IP address briefly in memory to limit abuse, and Cloudflare caches search results for up to 24 hours.</dd>
+        <dl><dt>Receives</dt><dd>The search term, usually the word's English meaning, plus the picture type and safe search. The request goes through a small BrewedLabs relay on Cloudflare, so Pixabay and Pexels see Cloudflare's address, not yours. To prevent misuse, the relay counts searches per IP address. For this it stores your IP address for up to one day, only in scrambled form and never together with what you searched for. Deleted entries can stay in Cloudflare's automatic backups for up to 30 days. The relay also holds your IP address briefly in memory, and Cloudflare caches search results for up to 24 hours.</dd>
         <dt>When</dt><dd>When you open the picture picker, and after you save a word without a picture if "Suggest a picture automatically" is on (Wi-Fi only).</dd></dl>
       </section>
       <section class="svc">
